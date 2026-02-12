@@ -3,5 +3,5 @@ kind: ConfigMap
 metadata:
   name: app2-config
 data:
-  LOG_LEVEL: "INFO"
-  RETRY_COUNT: "1"
+  LOG_LEVEL: "WARN"
+  RETRY_COUNT: "3"
