@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app2-config
+data:
+  LOG_LEVEL: "WARN"
+  RETRY_COUNT: "3"
